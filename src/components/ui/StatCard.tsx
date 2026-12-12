@@ -134,7 +134,7 @@ const StatCard = React.forwardRef<HTMLDivElement, StatCardProps>(
               <IconComponent className="size-5 text-primary group-hover:text-white transition-colors duration-500" />
             </div>
           )}
-          <div className="text-3xl font-black font-serif mb-1 text-foreground">{displayValue}</div>
+          <div className="text-3xl font-black font-mono tabular-nums mb-1 text-foreground">{displayValue}</div>
           <div className="text-[10px] text-foreground/40 uppercase font-black tracking-[0.2em]">{label}</div>
         </div>
       )
@@ -150,7 +150,7 @@ const StatCard = React.forwardRef<HTMLDivElement, StatCardProps>(
         )}
         {...props}
       >
-        <div className="text-4xl md:text-5xl font-serif font-bold text-primary italic">{displayValue}</div>
+        <div className="text-4xl md:text-5xl font-mono tabular-nums font-bold text-primary">{displayValue}</div>
         <div className="text-[10px] font-black uppercase tracking-[0.4em] text-white/60">{label}</div>
       </div>
     )

@@ -12,8 +12,9 @@
   --color-background: #f8fafc;
   --color-foreground: #0f172a;
 
-  --font-sans: 'Inter', var(--font-geist-sans), system-ui, sans-serif;
-  --font-serif: 'Playfair Display', serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 
   --radius-card: 1rem;
   --radius-button: 0.75rem;
