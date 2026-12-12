@@ -63,6 +63,14 @@ export interface Award {
   eventVenue?: string;
 }
 
+export interface GalleryItem {
+  id: string;
+  src?: string;
+  image?: string;
+  title: string;
+  category: string;
+}
+
 export interface Editor {
   id: string;
   name: string;

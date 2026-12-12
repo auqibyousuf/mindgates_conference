@@ -24,6 +24,9 @@ export async function POST(request: Request) {
       case "editors":
         filename = "editors.json";
         break;
+      case "gallery":
+        filename = "gallery.json";
+        break;
       default:
         return NextResponse.json({ error: "Invalid type" }, { status: 400 });
     }

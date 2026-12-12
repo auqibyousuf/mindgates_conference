@@ -5,7 +5,7 @@ import {
   Save, RefreshCw, FileText, Settings, CheckCircle2,
   AlertCircle, AlertTriangle, Plus, Trash2, Edit3, ChevronRight, X, Bell,
   Calendar, Award, Users, BarChart, User, Mail, Phone,
-  Building2, MapPin, Download
+  Building2, MapPin, Download, Camera
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { GlassContainer } from '@/components/GlassContainer';
@@ -76,6 +76,11 @@ const TAB_SCHEMAS: Record<string, Record<string, unknown>> = {
     category: 'Update',
     date: '',
   },
+  'gallery.json': {
+    title: '',
+    category: 'Conference',
+    image: '',
+  },
 };
 
 export default function AdminPage() {
@@ -96,6 +101,7 @@ export default function AdminPage() {
     { name: 'books.json', label: 'Books/Publications', icon: FileText, type: 'array' },
     { name: 'awards.json', label: 'Awards/Honors', icon: Award, type: 'array' },
     { name: 'editors.json', label: 'Editorial Board', icon: Users, type: 'array' },
+    { name: 'gallery.json', label: 'Gallery', icon: Camera, type: 'array' },
     { name: 'notifications.json', label: 'Live Updates', icon: Bell, type: 'array' },
     { name: 'submissions.json', label: 'Submitted Papers', icon: FileText, type: 'array' },
     { name: 'stats.json', label: 'Statistics', icon: BarChart, type: 'stats' },

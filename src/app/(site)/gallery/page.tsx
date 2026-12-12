@@ -5,22 +5,15 @@ import { GlassContainer } from '@/components/GlassContainer';
 
 import { SubPageHero } from '@/components/SubPageHero';
 import siteConfigDefault from '@/data/siteConfig.json';
+import galleryDefault from '@/data/gallery.json';
 import { readData } from '@/lib/data-handler';
-import { SiteConfig } from '@/lib/types';
+import { SiteConfig, GalleryItem } from '@/lib/types';
 
 export const dynamic = 'force-dynamic';
 
 export default async function GalleryPage() {
   const siteConfig = ((await readData('siteConfig.json')) as SiteConfig) || siteConfigDefault;
-
-  const images = [
-    { src: "/images/gallery/gallery-1.png", title: "Global Academic Forum 2024", category: "Conference" },
-    { src: "/images/gallery/gallery-2.png", title: "Scholarly Networking Event", category: "Networking" },
-    { src: "/images/gallery/gallery-1.png", title: "Research Excellence Workshop", category: "Workshop" },
-    { src: "/images/gallery/gallery-2.png", title: "International Symposium", category: "Conference" },
-    { src: "/images/gallery/gallery-1.png", title: "Book Launch Ceremony", category: "Event" },
-    { src: "/images/gallery/gallery-2.png", title: "Academic Collaboration", category: "Networking" },
-  ];
+  const images = ((await readData('gallery.json')) as GalleryItem[]) || (galleryDefault as GalleryItem[]);
 
   return (
     <main className="min-h-screen bg-background">
@@ -40,7 +33,7 @@ export default async function GalleryPage() {
              <GlassContainer key={i} variant="light" className="p-0 overflow-hidden group cursor-pointer break-inside-avoid shadow-2xl">
                 <div className="relative aspect-4/3 overflow-hidden">
                    <Image 
-                     src={img.src} 
+                     src={img.image || img.src || "/images/gallery/gallery-1.png"} 
                      alt={img.title}
                      fill
                      className="object-cover transition-all duration-700 group-hover:scale-110"
