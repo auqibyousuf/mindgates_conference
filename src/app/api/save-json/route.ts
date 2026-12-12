@@ -8,7 +8,7 @@ export async function GET(request: Request) {
     const { searchParams } = new URL(request.url);
     const filename = searchParams.get('filename');
     
-    const allowedFiles = ['siteConfig.json', 'conferences.json', 'books.json', 'awards.json', 'editors.json', 'notifications.json', 'stats.json', 'submissions.json'];
+    const allowedFiles = ['siteConfig.json', 'conferences.json', 'books.json', 'awards.json', 'editors.json', 'notifications.json', 'stats.json', 'submissions.json', 'gallery.json'];
     if (!filename || !allowedFiles.includes(filename)) {
       return NextResponse.json({ error: 'Invalid filename' }, { status: 400 });
     }
@@ -38,7 +38,7 @@ export async function POST(request: Request) {
   try {
     const { filename, data } = await request.json();
     
-    const allowedFiles = ['siteConfig.json', 'conferences.json', 'books.json', 'awards.json', 'editors.json', 'notifications.json', 'stats.json', 'submissions.json'];
+    const allowedFiles = ['siteConfig.json', 'conferences.json', 'books.json', 'awards.json', 'editors.json', 'notifications.json', 'stats.json', 'submissions.json', 'gallery.json'];
     if (!allowedFiles.includes(filename)) {
       return NextResponse.json({ error: 'Invalid filename' }, { status: 400 });
     }

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "src": "/images/gallery/gallery-1.png",
+    "title": "Global Academic Forum 2024",
+    "category": "Conference"
+  },
+  {
+    "id": "2",
+    "src": "/images/gallery/gallery-2.png",
+    "title": "Scholarly Networking Event",
+    "category": "Networking"
+  },
+  {
+    "id": "3",
+    "src": "/images/gallery/gallery-1.png",
+    "title": "Research Excellence Workshop",
+    "category": "Workshop"
+  },
+  {
+    "id": "4",
+    "src": "/images/gallery/gallery-2.png",
+    "title": "International Symposium",
+    "category": "Conference"
+  },
+  {
+    "id": "5",
+    "src": "/images/gallery/gallery-1.png",
+    "title": "Book Launch Ceremony",
+    "category": "Event"
+  },
+  {
+    "id": "6",
+    "src": "/images/gallery/gallery-2.png",
+    "title": "Academic Collaboration",
+    "category": "Networking"
+  }
+]

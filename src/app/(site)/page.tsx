@@ -298,7 +298,10 @@ export default async function Home() {
 
       {/* Featured Book */}
       <section className='py-4 sm:py-8 md:py-12 lg:py-16 bg-slate-50 text-foreground relative overflow-hidden border-t border-slate-200'>
-        <div className="absolute inset-0 bg-[url('/images/banners/hero-v2.png')] bg-cover bg-fixed opacity-10 grayscale" />
+        <div
+          className='absolute inset-0 bg-cover bg-fixed opacity-10 grayscale'
+          style={{ backgroundImage: `url('${siteConfig.hero.booksImage || '/images/banners/hero-v2.png'}')` }}
+        />
         <div className='absolute bottom-0 left-0 w-full h-1/2 bg-linear-to-t from-primary/20 to-transparent' />
 
         <FadeIn className='section-container relative z-10'>
@@ -315,12 +318,12 @@ export default async function Home() {
               </div>
               <div className='space-y-3 sm:space-y-4 p-5 sm:p-8 rounded-3xl bg-white shadow-2xl'>
                 <p className='text-xl sm:text-2xl md:text-3xl font-serif font-bold text-foreground leading-tight'>
-                  Modern Research Methodologies
+                  {featuredBook?.title || 'Modern Research Methodologies'}
                 </p>
                 <div className='flex flex-wrap gap-2 sm:gap-4 items-center text-foreground/50 text-[10px] sm:text-xs font-bold uppercase tracking-widest'>
-                  <span>By Dr Naseer Ganiee</span>
+                  <span>By {featuredBook?.author || 'Dr Naseer Ganiee'}</span>
                   <span className='size-1 rounded-full bg-primary hidden sm:inline-block' />
-                  <span>ISBN: 978-3-16-148410-0</span>
+                  <span>ISBN: {featuredBook?.isbn || '978-3-16-148410-0'}</span>
                 </div>
               </div>
               <p className='text-sm sm:text-base text-foreground/70 leading-relaxed font-light'>
